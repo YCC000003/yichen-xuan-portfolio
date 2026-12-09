@@ -31,6 +31,10 @@ jobs:
           version: "1.8.26"
       - name: Render the portfolio
         run: quarto render
+      - name: Remove unused icon assets
+        run: |
+          sed -i '/bootstrap-icons\.css/d' dist/index.html
+          rm -f dist/site_libs/bootstrap/bootstrap-icons.css dist/site_libs/bootstrap/bootstrap-icons.woff
       - name: Upload the rendered site
         uses: actions/upload-pages-artifact@v4
         with:
