@@ -1,0 +1,68 @@
+---
+pagetitle: "Yichen Xuan"
+description-meta: "Yichen Xuan is a Statistics and Data Science student at UCLA. Explore her education, statistics tutoring, and academic projects."
+---
+
+::: {.profile-intro}
+# Yichen Xuan {.profile-name}
+
+[Statistics & Data Science at UCLA]{.profile-subtitle}
+
+I’m an undergraduate interested in statistical modeling and making quantitative ideas easier to understand. My experience includes tutoring statistics and building predictive models in R.
+
+::: {.profile-actions}
+[Download CV](cv/yichen-xuan-cv.pdf){.cv-button download="yichen-xuan-cv.pdf"}
+
+[yichen03@ucla.edu](mailto:yichen03@ucla.edu){.email-link}
+:::
+:::
+
+::: {.portfolio-section}
+## Education {#education}
+
+::: {.section-content}
+::: {.portfolio-entry}
+### University of California, Los Angeles
+
+[B.S. in Statistics and Data Science]{.entry-detail}
+
+[Expected Winter 2027]{.entry-date}
+:::
+
+::: {.portfolio-entry}
+### Santa Barbara City College
+
+[A.A. in Liberal Arts and Sciences, Science and Mathematics]{.entry-detail}
+
+[Spring 2025 · Graduated with Honors]{.entry-date}
+:::
+:::
+:::
+
+::: {.portfolio-section}
+## Experience {#experience}
+
+::: {.section-content}
+::: {.portfolio-entry}
+### Statistics Tutor
+
+[Santa Barbara City College · Fall 2024]{.entry-date}
+
+I tutored students in two statistics courses, helping them work through problems and prepare for exams. I adapted my explanations to each student’s needs.
+:::
+:::
+:::
+
+::: {.portfolio-section}
+## Projects {#projects}
+
+::: {.section-content}
+::: {.portfolio-entry}
+### Household Size Prediction
+
+[Kaggle course project · Summer 2026]{.entry-date}
+
+My four-person team used Amazon purchase data to predict household size. I compared 10 regression models using five-fold cross-validation and helped document the results.
+:::
+:::
+:::

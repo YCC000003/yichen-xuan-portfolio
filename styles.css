@@ -1,0 +1,208 @@
+:root {
+  --ink: #14263b;
+  --body-text: #334860;
+  --muted: #51657a;
+  --accent: #164fa6;
+  --line: #d7e2ee;
+  --page: #f8fbff;
+  --content-width: 61rem;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+#quarto-header .navbar {
+  background: var(--page);
+  border-bottom: 1px solid var(--line);
+  padding-block: 0.65rem;
+}
+
+#quarto-header .navbar-container {
+  max-width: calc(var(--content-width) + 3rem);
+  padding-inline: 1.5rem;
+}
+
+.navbar .navbar-brand,
+.navbar .navbar-nav .nav-link {
+  color: var(--ink);
+}
+
+.navbar .navbar-brand {
+  font-size: 1rem;
+  font-weight: 720;
+}
+
+.navbar .navbar-nav .nav-link {
+  font-size: 0.9375rem;
+  padding-inline: 0.85rem;
+}
+
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link:focus-visible {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+#quarto-content.page-layout-full {
+  display: block;
+  padding: 0 1.5rem;
+}
+
+#quarto-document-content {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0 0 3.75rem;
+}
+
+.profile-intro {
+  padding-block: clamp(4rem, 9vw, 7.25rem) clamp(3.15rem, 7vw, 5.45rem);
+}
+
+.profile-intro::before {
+  display: block;
+  width: 2.5rem;
+  height: 0.23rem;
+  margin-bottom: 1.3rem;
+  background: var(--accent);
+  content: "";
+}
+
+.profile-intro .profile-name {
+  color: var(--ink);
+  font: 650 clamp(3.1rem, 7.6vw, 6rem) / 1.06 Georgia, "Times New Roman", serif;
+  letter-spacing: -0.056em;
+  margin: 0;
+}
+
+.profile-intro > p {
+  max-width: 36rem;
+  margin: 0.95rem 0 0;
+  color: var(--body-text);
+}
+
+.profile-subtitle {
+  color: var(--accent);
+  font-size: clamp(1.05rem, 2.8vw, 1.27rem);
+  font-weight: 660;
+}
+
+.profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.profile-actions p {
+  margin: 0;
+}
+
+.cv-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.05rem;
+  border-radius: 0.32rem;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.94rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.cv-button:hover,
+.cv-button:focus-visible {
+  background: #103e85;
+  color: #fff;
+}
+
+.email-link {
+  color: var(--accent);
+  font-size: 0.94rem;
+  font-weight: 580;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  overflow-wrap: anywhere;
+}
+
+.portfolio-section {
+  display: grid;
+  grid-template-columns: minmax(9rem, 1fr) minmax(0, 2.55fr);
+  gap: 1rem 2rem;
+  padding-block: 1.9rem 2.15rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 4.75rem;
+}
+
+.portfolio-section:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.portfolio-section h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+  font: 650 1.68rem / 1.2 Georgia, "Times New Roman", serif;
+}
+
+.portfolio-entry + .portfolio-entry {
+  margin-top: 1.35rem;
+}
+
+.portfolio-entry h3 {
+  margin: 0 0 0.24rem;
+  color: var(--ink);
+  font-size: 1.075rem;
+  font-weight: 710;
+  line-height: 1.4;
+}
+
+.portfolio-entry p {
+  max-width: 38rem;
+  margin: 0;
+  color: var(--body-text);
+}
+
+.portfolio-entry p + p {
+  margin-top: 0.45rem;
+}
+
+.portfolio-entry p:has(.entry-detail) + p:has(.entry-date) {
+  margin-top: 0.15rem;
+}
+
+.entry-date {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+@media (max-width: 575.98px) {
+  #quarto-header .navbar-container,
+  #quarto-content.page-layout-full {
+    padding-inline: 1.15rem;
+  }
+
+  .portfolio-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.85rem;
+    padding-block: 1.45rem 1.65rem;
+  }
+
+  #quarto-document-content {
+    padding-bottom: 2.5rem;
+  }
+}

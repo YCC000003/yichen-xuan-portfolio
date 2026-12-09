@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: dist
+  render:
+    - index.qmd
+  resources:
+    - cv/yichen-xuan-cv.pdf
+
+website:
+  title: "Yichen Xuan"
+  search: false
+  navbar:
+    background: light
+    right:
+      - text: Education
+        href: index.qmd#education
+      - text: Experience
+        href: index.qmd#experience
+      - text: Projects
+        href: index.qmd#projects
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    anchor-sections: false
+    smooth-scroll: true
+    page-layout: full
